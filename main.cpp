@@ -30,12 +30,12 @@ int main(void)
         sworld.placeFlatFloor(i, STONE);
     sworld.placeFlatFloor(4, DIRT);
 
-    sworld.addNewStaticStructure(createChair(Vec3I { 2, 5,  2 }));
+    sworld.addNewStaticStructure(createChair(Vec3I { 2, 5, 2 }));
     sworld.addNewStaticStructure(createTable(Vec3I { 2, 5, 6 }));
 
     sworld.placeParallelepiped({ 20,  0, 20 }, { 40, 20, 40 }, STONE);
     sworld.placeParallelepiped({ 22,  2, 22 }, { 38, 20, 38 }, AIR);
-    sworld.placeParallelepiped({ 24,  17, 20 }, { 25, 18, 21 }, AIR);
+    sworld.placeParallelepiped({ 24, 17, 20 }, { 25, 18, 21 }, AIR);
     sworld.placeParallelepiped({ 22,  2, 22 }, { 38, 15, 38 }, WATER);
 
     sworld.updateWorldVoxelSurfaceVisibility();
